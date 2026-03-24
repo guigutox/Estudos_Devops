@@ -1,0 +1,40 @@
+Alerta de CPU: 100% data: Sun Mar 22 18:28:16 -03 2026 processos:     PID    PPID CMD                         %CPU
+      8       2 plan9 --control-socket 7 --  0.1
+      1       0 /sbin/init                   0.0
+   2870     390 -bash                        0.0
+     54       1 /usr/lib/systemd/systemd-jo  0.0
+    390     389 -bash                        0.0
+    179       1 @dbus-daemon --system --add  0.0
+    197       1 /usr/lib/systemd/systemd-lo  0.0
+    203       1 /usr/libexec/wsl-pro-servic  0.0
+    100       1 /usr/lib/systemd/systemd-ud  0.0
+Alerta de CPU: 100% data: Sun Mar 22 18:28:21 -03 2026 processos:     PID    PPID CMD                         %CPU
+      8       2 plan9 --control-socket 7 --  0.1
+      1       0 /sbin/init                   0.0
+   2870     390 -bash                        0.0
+     54       1 /usr/lib/systemd/systemd-jo  0.0
+    390     389 -bash                        0.0
+    179       1 @dbus-daemon --system --add  0.0
+    197       1 /usr/lib/systemd/systemd-lo  0.0
+    203       1 /usr/libexec/wsl-pro-servic  0.0
+    100       1 /usr/lib/systemd/systemd-ud  0.0
+Alerta de CPU: 100% data: Sun Mar 22 18:28:26 -03 2026 processos:     PID    PPID CMD                         %CPU
+      8       2 plan9 --control-socket 7 --  0.1
+   2870     390 -bash                        0.0
+      1       0 /sbin/init                   0.0
+     54       1 /usr/lib/systemd/systemd-jo  0.0
+    390     389 -bash                        0.0
+    179       1 @dbus-daemon --system --add  0.0
+    197       1 /usr/lib/systemd/systemd-lo  0.0
+    203       1 /usr/libexec/wsl-pro-servic  0.0
+    100       1 /usr/lib/systemd/systemd-ud  0.0
+Alerta de CPU: 100% data: Sun Mar 22 18:28:37 -03 2026 processos:     PID    PPID CMD                         %CPU
+      8       2 plan9 --control-socket 7 --  0.1
+   2870     390 -bash                        0.0
+      1       0 /sbin/init                   0.0
+     54       1 /usr/lib/systemd/systemd-jo  0.0
+    390     389 -bash                        0.0
+    179       1 @dbus-daemon --system --add  0.0
+    197       1 /usr/lib/systemd/systemd-lo  0.0
+    203       1 /usr/libexec/wsl-pro-servic  0.0
+    100       1 /usr/lib/systemd/systemd-ud  0.0
